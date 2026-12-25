@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request a Free Septic Quote — Dallas County, Iowa</title>
+<meta name="description" content="Request a free, no-obligation septic installation, replacement, or inspection quote for Dallas County, Waukee, Adel, Van Meter, and Dallas Center, Iowa.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="topbar">Serving Dallas County &amp; the western Des Moines exurbs — Waukee · Adel · Van Meter · Dallas Center</div>
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html">
+      <span class="name">Dallas County Septic</span><br>
+      <span class="tag">Installation Guide &amp; Quote Service</span>
+    </a>
+    <nav class="main">
+      <a href="cost-guide.html">Costs</a>
+      <a href="process.html">How It Works</a>
+      <a href="system-types.html">System Types</a>
+      <a href="time-of-transfer.html">Selling a Home?</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <!-- PLACEHOLDER: the call-tracking number will replace this slot before launch. No number is shown until a real one exists. -->
+    <span class="phone-slot">[phone number coming soon]</span>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <p class="eyebrow">Free Quote</p>
+  <h1>Request your free septic quote</h1>
+  <p class="lede">Two minutes of details gets you a straight answer: which cost range your property likely falls into, what the next step is, and what it will take to get your system permitted and installed. No cost, no obligation.</p>
+</div>
+
+<section class="band">
+  <div class="wrap">
+    <div class="quote-box">
+      <!--
+        FORM WIRING (local build):
+        - Posts to /api/quote on the local server (server.py, in this project),
+          which appends each submission to data/leads.csv and data/leads.jsonl.
+        - No external form service is used and nothing is sent anywhere.
+        - EMAIL FALLBACK: when a real contact inbox exists, add a fallback link
+          under the form of the form:
+          <a href="mailto:INBOX?subject=Septic quote request&body=...">Email your request instead</a>
+          Do not publish an address until one actually exists.
+      -->
+      <form class="quote" action="/api/quote" method="post">
+        <div><label for="q-name">Your name</label><input id="q-name" name="name" type="text" required autocomplete="name"></div>
+        <div><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" required autocomplete="tel"></div>
+        <div><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+        <div><label for="q-town">Town / area</label>
+          <select id="q-town" name="town">
+            <option>Waukee fringe</option><option>Adel</option><option>Van Meter</option>
+            <option>Dallas Center</option><option>West Des Moines fringe</option>
+            <option>Granger / Woodward area</option><option>Other Dallas County</option>
+          </select></div>
+        <div class="full"><label for="q-type">What do you need?</label>
+          <select id="q-type" name="need">
+            <option>New system — new home build</option>
+            <option>Replacement — existing system failing or old</option>
+            <option>Time-of-transfer inspection (buying or selling)</option>
+            <option>Not sure — I need advice first</option>
+          </select></div>
+        <div class="full"><label for="q-msg">Tell us about the property</label>
+          <textarea id="q-msg" name="message" rows="5" placeholder="Address or nearest cross streets, lot size, whether a soil test has been done, and your timeline."></textarea></div>
+        <div class="full"><button class="btn gold" type="submit">Request My Free Quote</button></div>
+      </form>
+      <p class="small" style="margin-top:14px">Prefer to start with the county? Dallas County Environmental Health issues the permits: 515-993-5803. Permit fee for a home: $175.</p>
+    </div>
+
+    <h2 style="margin-top:40px">What happens after you send it</h2>
+    <ol class="steps">
+      <li><h3>We read the details</h3><p>Your lot, town, and what you know so far — including whether a soil analysis already exists.</p></li>
+      <li><h3>You get a straight range</h3><p>Which cost band your property most likely falls into — conventional ($12,000–$20,000) or engineered ($25,000–$40,000) — and what would settle it.</p></li>
+      <li><h3>Next step, in the right order</h3><p>Soil test, design, permit, install — sequenced so the septic side never delays your build or your closing.</p></li>
+    </ol>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>Dallas County Septic</h3>
+        <p>A local guide and quote service for septic installation, replacement, and inspections in Dallas County, Iowa. Installation work is performed by licensed Iowa septic contractors.</p>
+      </div>
+      <div>
+        <h3>Guides</h3>
+        <ul>
+          <li><a href="cost-guide.html">Septic cost guide</a></li>
+          <li><a href="process.html">How the process works</a></li>
+          <li><a href="system-types.html">System types explained</a></li>
+          <li><a href="time-of-transfer.html">Time-of-transfer inspections</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Service areas</h3>
+        <ul>
+          <li><a href="waukee.html">Waukee fringe</a></li>
+          <li><a href="adel.html">Adel</a></li>
+          <li><a href="van-meter.html">Van Meter</a></li>
+          <li><a href="dallas-center.html">Dallas Center</a></li>
+          <li><a href="west-des-moines.html">West Des Moines fringe</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>County office</h3>
+        <p>Septic permits: Dallas County Environmental Health<br>515-993-5803<br>Permit fee for a home: $175</p>
+        <p><a href="quote.html">Request a quote →</a></p>
+      </div>
+    </div>
+    <p class="foot-fine">Your details are used only to respond to your quote request. This site is an information and quote-request service, not a government office and not the permitting authority.</p>
+  </div>
+</footer>
+
+<script>
+/* Preselect the town when arriving from a service-area page (?town=Adel etc.) */
+(function(){
+  var t = new URLSearchParams(location.search).get('town');
+  if(!t) return;
+  var sel = document.getElementById('q-town');
+  for(var i=0;i<sel.options.length;i++){
+    if(sel.options[i].text.toLowerCase() === t.toLowerCase()){ sel.selectedIndex = i; break; }
+  }
+})();
+</script>
+</body>
+</html>
